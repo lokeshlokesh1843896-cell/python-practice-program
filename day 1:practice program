@@ -1,0 +1,113 @@
+#input and output
+a=int(input())
+b=float(input())
+c=input()
+d=int(input())
+e=float(input())
+print(a)
+print(b)
+print(c)
+print(d)
+print(e)
+
+#progressive float execution
+import struct
+number = float(input())
+number=struct.unpack('f',struct.pack('f',number))[0]
+print(f"{number:.5f}")
+print(f"{number:.4f}")
+print(f"{number:.3f}")
+print(f"{number:.2f}")
+print(f"{number:.1f}")
+print(f"{number:.0f}")
+
+#Problem: Sum, Difference, Product, Division and Modulo.
+A, B = map(int, input().split())
+print(A + B)
+print(A - B)
+print(A * B)
+q=abs(A)//abs(B)
+if (A < 0) != (B < 0):
+  q=-q
+print(q)
+print(A - q*B)
+
+# execute conversion of other datatype.
+n=int(input())
+print(chr(n))
+
+#Update Counter
+counter = int(input())
+counter = counter + 5
+counter = counter * 2
+counter = counter - 3
+print(counter)
+
+#odd or even
+n=int(input())
+print("Even"if n%2==0 else "Odd")
+
+#Greatest Among Three Numbers
+a=int(input())
+b=int(input())
+c=int(input())
+if a>b and a>c:
+  print(a)
+elif b>c:
+  print(b)
+else:
+  print(c)
+
+#Character Digit to Integer
+digit=input()
+print(int(digit))
+
+#Personalized Greeting
+name = input()
+print(f"Hi {name}, welcome to the programming class!")
+
+#Calculate Total and Average Marks
+name = input()
+m1 = int(input())
+m2 = int(input())
+m3 = int(input())
+m4 = int(input())
+m5 = int(input())
+total = m1 + m2 + m3 + m4 + m5
+average = total / 5
+print(f"Student Name: {name}")
+print(f"Total Marks: {total}")
+print(f"Average Marks: {average:.2f}")
+
+#Shape Area Calculation
+a = float(input())
+l = float(input())
+b = float(input())
+r = float(input())
+B = float(input())
+h = float(input())
+square_area = a * a
+rectangle_area = l * b
+circle_area = 3.14 * r * r
+triangle_area = 0.5 * B * h
+print(f"Area of Square={square_area:g}")
+print(f"Area of Rectangle={rectangle_area:g}")
+print(f"Area of Circle={circle_area:.2f}")
+print(f"Area of Triangle={triangle_area:g}")
+
+#Shape Perimeter Calculation Program
+a = int(input())
+l = int(input())
+w = int(input())
+r = int(input())
+s1 = int(input())
+s2 = int(input())
+base = int(input())
+square = 4 * a
+rectangle = 2 * (l + w)
+circle = 2 * 3.14 * r
+triangle = s1 + s2 + base
+print(square)
+print(rectangle)
+print(format(circle, ".2f"))
+print(triangle)
