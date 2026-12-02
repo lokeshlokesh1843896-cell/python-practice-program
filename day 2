@@ -1,0 +1,81 @@
+//Python Practice
+
+//Program 1: Shopping Bill Calculator
+
+price1 = float(input("Enter first product price: "))
+price2 = float(input("Enter second product price: "))
+total = price1 + price2
+higher = max(price1, price2)
+lower = min(price1, price2)
+print("Total Bill:", total)
+print("Higher Price:", higher)
+print("Lower Price:", lower)
+
+Output
+
+Enter first product price: 100
+Enter second product price: 50
+Total Bill: 150.0
+Higher Price: 100.0
+Lower Price: 50.0
+
+//Program 2: Student Mark Percentage
+
+marks = int(input("Enter obtained marks: "))
+total = int(input("Enter total marks: "))
+percentage = (marks / total) * 100
+print("Percentage:", format(percentage, ".2f"))
+
+Output
+
+Enter obtained marks: 450
+Enter total marks: 500
+Percentage: 90.00
+
+//Problem 3: Room Flooring Calculator
+
+length = float(input("Enter room length: "))
+width = float(input("Enter room width: "))
+area = length * width
+perimeter = 2 * (length + width)
+print("Area:", format(area, ".2f"))
+print("Perimeter:", format(perimeter, ".2f"))
+
+
+ Output
+Enter room length: 10.5
+Enter room width: 5.5
+Area: 57.75
+Perimeter: 32.00
+
+//Problem 4: Delivery Distance Calculator
+
+distance = float(input())
+whole_distance = int(distance)
+print(whole_distance)
+
+### Output
+
+Input:
+12.8
+
+Output:
+12
+
+//Problem 5: Packaging Calculator
+
+import math
+total_items = int(input())
+capacity = int(input())
+boxes = math.ceil(total_items / capacity)
+print(boxes)
+
+
+ Output
+
+Input:
+25
+10
+
+Output:
+3
