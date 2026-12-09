@@ -1,0 +1,96 @@
+                                  DAY-04
+----------------------------------------------------------------------------------------------------------------------
+1.Given two integers L and R, print every Strong number in the inclusive range from L to R, in increasing order.
+import math
+a,b=map(int,input().split())
+h=False
+
+for i in range(a,b+1):
+  n=i
+  t=0
+  if n==0:
+    t=math.factorial(0)
+  while n>0:
+    p=n%10
+    t=t+math.factorial(p)
+    n=n//10
+  if i==t:
+    h=True
+    print(i,end=" ")
+if h==False:
+  print(-1)
+-------------------------------------------------------------------------------
+2. Given a positive integer N, find the digit that appears most often in its decimal representation. If multiple digits share the highest frequency, output the smallest of those digits.
+
+n=input()
+m=0
+f=0
+for i in range(10):
+    c=n.count(str(i))
+    if c>m:
+        m=c
+        f=i
+print(f)
+3. Given two integers L and R, print every perfect number in the inclusive range from L to R.
+A perfect number is a positive integer equal to the sum of its proper divisors. Proper divisors are the positive divisors of a number, excluding the number itself. For example, the proper divisors of 6 are 1, 2, and 3, and their sum is 6.
+
+a,n=map(int,input().split())
+h=False
+for i in range(a,n+1):
+  c=0
+  for j in range(1,i):
+    if i%j==0:
+      c=c+j
+  if i==c:
+    h=True
+    print(i,end=" ")
+if h==False:
+  print("No perfect numbers")
+4. Given a positive integer, find the largest digit that appears at least twice in its decimal representation. If no digit appears more than once, print -1.
+
+s=int(input())
+n=str(s)
+m=0
+f=0
+for i in range(10,-1,-1):
+    c=n.count(str(i))
+    if c>m:
+        m=c
+        f=i
+if m==1:
+  print(-1)
+else:
+  print(f)
+5. Given a positive integer, repeatedly add its digits until only one digit remains. If that final digit is 1, the number is a Magic Number; otherwise, it is not a Magic Number.
+
+n=int(input())
+while n>9:
+  s=0
+  while n>0:
+    p=n%10
+    s+=p
+    n=n//10
+  n=s
+if n==1:
+  print("Magic Number")
+else:
+  print("Not a Magic Number")
+6. Given two integers N and K, find the smallest positive integer strictly greater than N that has exactly K positive divisors.
+For example, the divisors of 14 are 1, 2, 7, and 14, so 14 has exactly four positive divisors.
+
+n,k=map(int,input().split())
+while True:
+    n+=1
+    c=0
+    for i in range(1,int(n**0.5)+1):
+        if n%i==0:
+            if i==n//i:
+                c+=1
+            else:
+                c+=2
+
+    if c==k:
+        print(n)
+        break
+--------------------------------------------------------------
+
